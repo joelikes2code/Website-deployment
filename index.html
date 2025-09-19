@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jonathan S Pulickal - Profile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f2f2f2;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 20px;
+      background: white;
+      margin: 20px auto;
+      max-width: 900px;
+      border-radius: 8px;
+    }
+    img.profile {
+      display: block;
+      margin: 0 auto;
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+    }
+    footer {
+      background: #4a90e2;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+    form input, form textarea, form button {
+      display: block;
+      width: 100%;
+      margin: 8px 0;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jonathan S Pulickal</h1>
+    <p>Email: jonathanspulickal@gmail.com | Mobile: +91 9606797677</p>
+    <p>Location: Kaggadasapura, Bangalore, Karnataka</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="profile.jpg" alt="Profile Photo" class="profile">
+    <p>Motivated Computer Science and AIML student at Christ University (2023–2027), 
+       currently working on a machine learning project to predict air quality levels. 
+       Passionate about AI-driven solutions and eager to contribute to impactful projects.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>Programming Languages: Python, C, Java</li>
+      <li>Development Tools: Unity, MySQL, Linux</li>
+      <li>Other Skills: Adaptability, Academic Writing, Technical Writing</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ol>
+      <li><strong>Expense Tracker with UI in Java:</strong> Intuitive app for tracking expenses.</li>
+      <li><strong>Queen Concert Experience in Unity:</strong> Interactive crowd control mechanism for virtual concerts.</li>
+      <li><strong>Air Quality Prediction (Ongoing):</strong> AI-driven model to predict air quality levels.</li>
+    </ol>
+    </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label>
+        <input type="checkbox" name="subscribe"> Subscribe to newsletter
+      </label>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <h3>Find Me</h3>
+    <!-- Example iframe embedding Google Maps -->
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.0672!2d77.695!3d12.9716"
+      width="100%" height="250" style="border:0;" allowfullscreen loading="lazy"></iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Jonathan S Pulickal</p>
+  </footer>
+
+</body>
+</html>
